@@ -16,7 +16,7 @@ Your task is to monitor **one BTC 15-minute market** on Polymarket and compare i
 - Subscribe to the Polymarket **order book WebSocket**.
 
 ### Reference Price
-- Use a real-time BTC feed from **Binance or Hyperliquid** (WebSocket).
+- Use a real-time BTC feed from **Hyperliquid** (WebSocket).
 
 ---
 
