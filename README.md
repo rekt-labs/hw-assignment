@@ -3,7 +3,7 @@
 ## Assignment — Polymarket BTC 15-Minute Market Reaction-Time Study
 
 You are building a small research trading bot for **Polymarket**.  
-The goal is to measure **how quickly Polymarket updates tradable prices** in response to BTC price moves.
+The goal is to measure **how quickly Polymarket updates odds** in response to BTC price moves.
 
 Your task is to monitor **one BTC 15-minute market** on Polymarket and compare its **price-to-beat** against a fast external BTC price feed.
 
@@ -65,4 +65,4 @@ Using the collected logs:
 2. Sample logs
 3. Short written analysis
 
-This assignment is about **tradable latency**, not mid-price tracking or model complexity.
+This assignment is about **latency** measurements, not designing a BTC price prediction model.
