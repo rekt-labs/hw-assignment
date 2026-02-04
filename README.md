@@ -27,7 +27,7 @@ Track:
 - Orderbook updates (best bid and best ask)
 - Event id and price to beat for each market
 
-Check the market https://polymarket.com/event/btc-updown-15m-1770204600
+Check past markets https://polymarket.com/event/btc-updown-15m-1770204600 
 
 ### Reference Venue
 - BTC mid price with millisecond timestamps.
